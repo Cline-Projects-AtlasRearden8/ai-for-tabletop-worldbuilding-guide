@@ -20,7 +20,7 @@ player_characters:
   - name: "Syla"
     class: "Ranger"
     level: 5
-    backstory: "Woodland tracker seeking her missing sister.
+    backstory: "Woodland tracker seeking her missing sister."
 
 locations:
   - name: "Oakhaven"
@@ -75,9 +75,9 @@ After each session, take 5 minutes to journal what happened:
 Before each session, use Ollama to generate a catch-up summary:
 
 ```
-Summarize the previous session of "The Sunken Empires" campaign for D&D 5e. 
-Include: player character updates, active plot threads, current level, 
-recent major events, and unresolved hooks. Keep it to 3-4 paragraphs 
+Summarize the previous session of "The Sunken Empires" campaign for D&D 5e.
+Include: player character updates, active plot threads, current level,
+recent major events, and unresolved hooks. Keep it to 3-4 paragraphs
 for quick reference at the start of session.
 ```
 
@@ -88,8 +88,8 @@ Run with Ollama to get a refresher before play.
 Create new locations on the fly:
 
 ```
-You are a D&D 5e Game Master. Generate a location suitable for a level 4 party. 
-Include: name, type, description, 3 key features, potential encounters, 
+You are a D&D 5e Game Master. Generate a location suitable for a level 4 party.
+Include: name, type, description, 3 key features, potential encounters,
 and a d6 rumor table. Output as markdown.
 ```
 
@@ -101,15 +101,45 @@ Since everything is text-based (markdown/YAML), you can:
 - Export to PDF for archival
 - Version your campaign like code
 
+## Multi-Session Campaign Planning
+
+For long-running campaigns, consider these additional organizational patterns:
+
+### Session Spacing and Time Jumps
+Track the passage of time between sessions. Note any training, downtime activities, or aging effects on player characters. Use AI to generate downtime activities:
+
+```
+Summarize what each character did during the downtime between sessions. Include:
+- Gold earned from downtime activities
+- Any spells or abilities crafted or researched
+- Downtime activities like training, gambling, or social encounters
+- Any complications or story hooks that emerged during downtime
+```
+
+### Faction Tracking
+Keep notes on the major factions in your campaign world and their current standings with the party. Useful for creating political intrigue and unexpected complications.
+
+```
+Faction: The City Watch
+- Current stance: Hostile/Neutral/ Friendly (circle one)
+- Key members: Captain Thorne, Lieutenant Mara
+- Recent actions: Raided the party's safehouse, ignored a crime in progress
+- Party's last interaction: Bribed an officer, warned off a corrupt sergeant
+```
+
+### Adventure Log
+Maintain a running log of major events, monster discoveries, and plot revelations. This becomes an invaluable reference for new players joining the campaign or for refreshing your memory before a session after a long break.
+
 ## Next Steps
 
 You now have the full suite: [Getting Started](getting-started.md), [Local LLM Setup](ollama-setup.md), [Prompt Libraries](prompt-libraries.md), [Adventure Generation](adventure-generation.md), [NPC Creation](npc-creation.md), and [Campaign Tracking](campaign-tracking.md).
 
----
+## Quick Start Checklist
 
-**Quick Start Checklist**
 - [ ] Ollama installed and a model pulled
 - [ ] One adventure generated using the adventure-template
 - [ ] 3 NPCs created for your next session
 - [ ] Campaign data file initialized
 - [ ] First session notes template filled out
+- [ ] Faction standings documented
+- [ ] Session log started
