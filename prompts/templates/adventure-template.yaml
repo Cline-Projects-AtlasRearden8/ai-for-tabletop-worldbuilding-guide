@@ -1,0 +1,22 @@
+# Adventure Prompt Template
+
+name: "One-Shot Adventure"
+system: "D&D 5e"
+description: "Generate a complete one-shot adventure for a specified level party"
+level: "{{level}}"  # Replace with actual level (1-20)
+temperature: 0.7
+
+prompt: |
+  You are a D&D 5e Game Master. Generate a complete one-shot adventure for a level {{level}} party.
+
+  1. Title and level appropriateness
+  2. 3-room dungeon structure (entry, climax, conclusion)
+  3. 3 NPCs with names, motivations, and key dialogue
+  4. 1 main villain with stat block appropriate for the level
+  5. Treasure appropriate to the level
+  6. Hook to get the party involved
+  7. Countdown or time pressure element
+
+  Keep each section concise (3-5 sentences maximum). Output as markdown with clear section headers.
+
+  [Optional theme: "gothic horror," "high fantasy," "heist," "rescue mission"]

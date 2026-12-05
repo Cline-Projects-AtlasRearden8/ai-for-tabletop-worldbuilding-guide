@@ -1,0 +1,9 @@
+# Ollama model data
+ollama/
+
+# Temporary session outputs
+*.tmp
+
+# IDE files
+.vscode/
+*.swp
